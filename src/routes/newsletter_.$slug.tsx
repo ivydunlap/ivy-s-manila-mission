@@ -194,9 +194,9 @@ function PostPage() {
           </nav>
         )}
 
-        {/* Subscribe + Partner CTA */}
+        {/* Subscribe */}
         <section className="border-t border-ink/10 bg-paper/60 px-6 py-20">
-          <div className="mx-auto grid max-w-5xl gap-12 md:grid-cols-2 md:items-center">
+          <div className="mx-auto max-w-2xl">
             <div>
               <Eyebrow>Subscribe</Eyebrow>
               <p className="font-display mt-5 text-lg italic text-ink/65">
@@ -209,21 +209,6 @@ function PostPage() {
                 One email a month — stories, prayer requests, and what God is doing in Manila.
               </p>
               <SubscribeForm variant="inline" />
-            </div>
-            <div className="rounded-2xl border border-ink/10 bg-base p-8">
-              <Eyebrow>Partner</Eyebrow>
-              <h3 className="font-display text-2xl font-medium leading-snug">
-                Walk with me <span className="italic text-clay/90">financially.</span>
-              </h3>
-              <p className="mt-3 text-ink/65">
-                Every gift helps make this work possible. Join the team.
-              </p>
-              <Link
-                to="/partnership"
-                className="mt-6 inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-medium text-base transition-colors hover:bg-clay hover:text-white"
-              >
-                Partner with me →
-              </Link>
             </div>
           </div>
         </section>
