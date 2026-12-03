@@ -12,11 +12,106 @@ export type NewsletterPost = {
   isoDate: string; // for sorting "2026-05-01"
   year: number;
   excerpt: string;
-  cover: string;
+  cover?: string;
   blocks: PostBlock[];
 };
 
 export const posts: NewsletterPost[] = [
+  {
+    slug: "he-walks-slowly",
+    title: "He Walks Slowly",
+    date: "November 2026",
+    isoDate: "2026-11-01",
+    year: 2026,
+    excerpt:
+      "This place—and especially these people—are beginning to feel a little more like home.",
+    blocks: [
+      {
+        type: "p",
+        text: "Hello from Manila!",
+      },
+      {
+        type: "p",
+        text: "This month, I have seen God's provision again and again.",
+      },
+      {
+        type: "p",
+        text: "Before I left, I prayed constantly for community. I was nervous about leaving my family and friends and starting over somewhere unfamiliar. That concern has not disappeared completely, but people here have been quick to welcome me, listen to me, and walk with me. I already have mentors who encourage me and friends I've grown close to much sooner than I expected. Even on hard days, I no longer feel like I am facing this alone. This place—and especially these people—are beginning to feel a little more like home.",
+      },
+      {
+        type: "p",
+        text: "Part of settling in has meant adjusting to a pace of life that is much slower than the one I am used to. People are more relaxed and unhurried, and I am learning to be flexible when plans change or nobody quite knows what is happening next. I used to want every detail before stepping into something, but I am learning to show up anyway, serve where I can, and relax instead of trying to control the plan. It is not always comfortable, but it is one way I am growing here. It reminds me that the Lord is never in a rush. He walks slowly, and He is teaching me to walk slowly with Him so I do not miss what He is doing around me and within me.",
+      },
+      {
+        type: "h",
+        text: "A visit from home",
+      },
+      {
+        type: "p",
+        text: "One of the highlights of this month was having Kevin and Sam, my pastor and his wife from Restoration Church, here in Manila. Pastor Kevin was invited by KIM to speak at a pastors' conference, and while they were here, we were able to spend time together. It was incredibly refreshing to have people from home here, and I loved sharing a glimpse of life in Manila with them.",
+      },
+      {
+        type: "h",
+        text: "Standing out",
+      },
+      {
+        type: "p",
+        text: "One thing I didn't anticipate about living here is how much I would stand out as a foreigner. Whether I'm walking to church, running errands, or just out with friends, I can't seem to go anywhere unnoticed. People stare, and kids run up to talk to me and give me high-fives. Most of the time, it doesn't bother me. But some days, all I want is to blend in, and that's the one thing I can't do. I've wrestled with that, and if I'm honest, I've seen it as a disadvantage.",
+      },
+      {
+        type: "p",
+        text: 'Last month, I shared a room with Julia, who is from Poland, and was volunteering here for a month. Without even realizing it, she helped me see the situation differently. One day, the two of us sat down in the food court at the mall and noticed a group of women watching us from across the room. Julia later told me that she instantly knew they would ask for a picture. Sure enough, as we got up to leave, they came over and asked if they could take a photo with us. Julia said yes, but first she asked, "Can I tell you something?" Then she shared the gospel and prayed with them, and afterward we all took a picture together.',
+      },
+      {
+        type: "p",
+        text: "It was such a cool moment, and I walked away smiling. I never would have thought to use a moment like that to share the gospel, and I was so inspired. God can use the very thing I once saw as a burden for His kingdom and glory. Yes, I stand out here, but that gives me opportunities every day to point others to Jesus.",
+      },
+      {
+        type: "p",
+        text: "Learning Tagalog has been another way God is helping me connect with the people and culture here. My understanding has grown so much, and I can follow a lot of what people say to me. Speaking is a different story. I have found it difficult to step out of my comfort zone and practice speaking. But the more I practice, the more I improve and the more momentum I gain. It's still a challenge, but it's also so much fun to notice my progress and practice with my friends.",
+      },
+      {
+        type: "h",
+        text: "Vision 2020",
+      },
+      {
+        type: "p",
+        text: "I'm also beginning to find my place on KIM's marketing team as we prepare for a big campaign in 2027 called Vision 2020. Our goal is to see 20 children from the school and 20 children from the children's home sponsored within the first 100 days of 2027. It's an ambitious goal, but if it is the Lord's will, we are boldly asking Him for it. Much of my work right now involves creating materials and helping map out the campaign. I'll share more about Vision 2020 in a future newsletter.",
+      },
+      {
+        type: "h",
+        text: "Coming home for Christmas",
+      },
+      {
+        type: "p",
+        text: "I'm so excited to fly home at the end of December and spend a few weeks with family and friends! As it gets closer, I can feel myself already thinking about being home. Although I am so excited to visit, I don't want to miss what's happening here while I'm still in Manila. I'm doing my best to stay present and make the most of these last couple of weeks.",
+      },
+      {
+        type: "h",
+        text: "A few prayer requests",
+      },
+      {
+        type: "prayer",
+        items: [
+          "Pray that I have endurance and stay focused and present here in these final weeks before I come home.",
+          "Pray for Vision 2020: for wisdom as we prepare and for the 40 children we are praying will be sponsored.",
+          "Pray for my Tagalog, especially for confidence and recall when I speak.",
+        ],
+      },
+      {
+        type: "p",
+        text: "This month, God has been teaching me to slow down, stay flexible when I don't know the plan, and see how He can use the things I once saw as disadvantages. I'm grateful for the people who have welcomed and encouraged me here. Thank you for praying for me as I keep settling into life in Manila and for being part of this work with me! I miss you all!",
+      },
+      {
+        type: "p",
+        text: "With gratitude,",
+      },
+      {
+        type: "p",
+        text: "Ivy",
+      },
+    ],
+  },
   {
     slug: "the-first-days-of-my-new-life",
     title: "The First Days of My New Life",
@@ -25,7 +120,6 @@ export const posts: NewsletterPost[] = [
     year: 2026,
     excerpt:
       "My first days in Manila have brought excitement, uncertainty, new ministry work, and the start of a year that already feels different.",
-    cover: "/images/9A2BA09A-1E16-4B96-AFC5-6B1EABC2CC86_1_102_a.jpeg",
     blocks: [
       {
         type: "p",
@@ -44,11 +138,6 @@ export const posts: NewsletterPost[] = [
         text: "From the moment I arrived, I sensed this trip would be different from my short-term visits. On the drive from the airport, it began to sink in that I wasn't here for a few weeks—I was here to live for a year. The differences in daily life between the Philippines and the U.S. felt more immediate, and I remember thinking, \"Oh no, what did I get myself into? I'm really doing this.\"",
       },
       {
-        type: "img",
-        src: "/images/E9E24499-EA22-4C40-B5AF-524078C6DDD1_1_102_o.jpeg",
-        alt: "A Manila neighborhood street beneath a large tree",
-      },
-      {
         type: "p",
         text: "In that moment, God reminded me that I was right where He wanted me, and I felt a sense of peace. When I stepped out of the car, a local friend I had met on an earlier visit greeted me with a hug. Her welcome felt like a reminder of God's presence, which was exactly what I needed.",
       },
@@ -59,11 +148,6 @@ export const posts: NewsletterPost[] = [
       {
         type: "p",
         text: "My dad headed home on Monday after spending about 10 days here. Having him alongside me was such a gift. He helped set up AI tools for the ministry, brainstorm ways to build the marketing team for the future, and made it easier for me to settle in and connect with people. Those 10 days meant a lot to me not only because of the work he contributed, but because we got to share this experience together.",
-      },
-      {
-        type: "img",
-        src: "/images/2026-10-ivy-and-dad-on-plane.jpeg",
-        alt: "Ivy and her dad smiling together on the plane to Manila",
       },
       {
         type: "p",
@@ -112,7 +196,6 @@ export const posts: NewsletterPost[] = [
     year: 2026,
     excerpt:
       "A first newsletter, a departure update, and a grateful look at the community carrying me toward Manila.",
-    cover: "/images/IMG_2723.jpeg",
     blocks: [
       {
         type: "p",

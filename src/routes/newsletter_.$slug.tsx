@@ -13,7 +13,7 @@ export const Route = createFileRoute("/newsletter_/$slug")({
         { name: "description", content: post.excerpt },
         { property: "og:title", content: post.title },
         { property: "og:description", content: post.excerpt },
-        { property: "og:image", content: post.cover },
+        ...(post.cover ? [{ property: "og:image", content: post.cover }] : []),
       ],
     };
   },
@@ -85,16 +85,17 @@ function PostPage() {
           </div>
         </header>
 
-        {/* Cover */}
-        <div className="pt-10">
-          <div className="mx-auto max-w-5xl bg-paper">
-            <img
-              src={post.cover}
-              alt={post.title}
-              className="block aspect-[16/7] w-full object-cover object-center"
-            />
+        {post.cover && (
+          <div className="pt-10">
+            <div className="mx-auto max-w-5xl bg-paper">
+              <img
+                src={post.cover}
+                alt={post.title}
+                className="block aspect-[16/7] w-full object-cover object-center"
+              />
+            </div>
           </div>
-        </div>
+        )}
 
         {/* Body */}
         <div className="px-6 py-16 md:py-20">

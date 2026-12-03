@@ -63,39 +63,26 @@ function NewsletterPage() {
             ) : (
               <div className="grid gap-10 sm:grid-cols-2">
                 {sorted.map((p) => (
-                  <article key={p.slug} className="group flex flex-col">
+                  <article
+                    key={p.slug}
+                    className="group flex h-full flex-col rounded-2xl border border-ink/10 bg-paper/70 p-7 transition-colors hover:border-clay/40"
+                  >
+                    <div className="text-[10px] font-bold uppercase tracking-[0.25em] text-clay">
+                      {p.date}
+                    </div>
+                    <h3 className="font-display mt-3 text-2xl font-medium leading-snug transition-colors group-hover:text-clay">
+                      <Link to="/newsletter/$slug" params={{ slug: p.slug }}>
+                        {p.title}
+                      </Link>
+                    </h3>
+                    <p className="mt-3 flex-1 leading-relaxed text-ink/70">{p.excerpt}</p>
                     <Link
                       to="/newsletter/$slug"
                       params={{ slug: p.slug }}
-                      className="block overflow-hidden rounded-2xl bg-paper"
+                      className="font-display mt-6 inline-flex items-center gap-2 border-b-2 border-clay/30 pb-1 text-sm font-semibold italic transition-colors hover:border-clay"
                     >
-                      <div className="aspect-[4/3] overflow-hidden">
-                        <img
-                          src={p.cover}
-                          alt={p.title}
-                          loading="lazy"
-                          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                        />
-                      </div>
+                      Read more →
                     </Link>
-                    <div className="mt-5">
-                      <div className="text-[10px] font-bold uppercase tracking-[0.25em] text-clay">
-                        {p.date}
-                      </div>
-                      <h3 className="font-display mt-3 text-2xl font-medium leading-snug transition-colors group-hover:text-clay">
-                        <Link to="/newsletter/$slug" params={{ slug: p.slug }}>
-                          {p.title}
-                        </Link>
-                      </h3>
-                      <p className="mt-3 leading-relaxed text-ink/70">{p.excerpt}</p>
-                      <Link
-                        to="/newsletter/$slug"
-                        params={{ slug: p.slug }}
-                        className="font-display mt-5 inline-flex items-center gap-2 border-b-2 border-clay/30 pb-1 text-sm font-semibold italic transition-colors hover:border-clay"
-                      >
-                        Read more →
-                      </Link>
-                    </div>
                   </article>
                 ))}
               </div>
